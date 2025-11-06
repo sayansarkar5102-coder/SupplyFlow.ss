@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subway Surfers Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen">
+            <h1>SUBWAY SURFERS</h1>
+            <p class="subtitle">Clone Edition</p>
+            <button id="start-button" class="game-button">START GAME</button>
+            <div class="controls-info">
+                <h3>Controls:</h3>
+                <p>← → Arrow Keys: Move Left/Right</p>
+                <p>↑ Arrow Key or Space: Jump</p>
+                <p>↓ Arrow Key: Roll</p>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="screen hidden">
+            <h1>GAME OVER</h1>
+            <p class="score-display">Score: <span id="final-score">0</span></p>
+            <p class="coins-display">Coins: <span id="final-coins">0</span></p>
+            <button id="restart-button" class="game-button">PLAY AGAIN</button>
+        </div>
+
+        <!-- HUD -->
+        <div id="hud" class="hidden">
+            <div class="hud-item">
+                <span class="label">Score:</span>
+                <span id="score">0</span>
+            </div>
+            <div class="hud-item">
+                <span class="label">Coins:</span>
+                <span id="coins">0</span>
+            </div>
+            <div class="hud-item">
+                <span class="label">Speed:</span>
+                <span id="speed">1.0x</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
