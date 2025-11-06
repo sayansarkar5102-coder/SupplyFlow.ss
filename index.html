@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subway Surfers Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-overlay">
+            <div id="score-panel">
+                <div class="score-item">
+                    <span class="label">Score:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">Coins:</span>
+                    <span id="coins">0</span>
+                </div>
+            </div>
+            
+            <div id="start-screen" class="screen">
+                <h1>SUBWAY SURFERS</h1>
+                <p>Use Arrow Keys to Move</p>
+                <p>↑ Jump | ↓ Slide | ← → Switch Lanes</p>
+                <button id="start-btn">START GAME</button>
+            </div>
+            
+            <div id="game-over-screen" class="screen hidden">
+                <h1>GAME OVER</h1>
+                <div class="final-stats">
+                    <p>Final Score: <span id="final-score">0</span></p>
+                    <p>Coins Collected: <span id="final-coins">0</span></p>
+                </div>
+                <button id="restart-btn">RESTART</button>
+            </div>
+            
+            <div id="controls-hint">
+                <div>← →</div>
+                <div>↑ ↓</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
